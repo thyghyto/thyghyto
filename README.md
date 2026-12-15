@@ -1,78 +1,51 @@
- <p align="center">
-  <img src="assets/Perfil terminal Iceveil em ASCII.png" alt="thyghyto@github" />
-</p>
+from xml.sax.saxutils import escape
 
----
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-1E3A5F?style=for-the-badge&logo=html5&logoColor=FFFFFF)
-![CSS3](https://img.shields.io/badge/CSS3-1E3A5F?style=for-the-badge&logo=css3&logoColor=FFFFFF)
-![JavaScript](https://img.shields.io/badge/JavaScript-1E3A5F?style=for-the-badge&logo=javascript&logoColor=FFFFFF)
-![React](https://img.shields.io/badge/React-1E3A5F?style=for-the-badge&logo=react&logoColor=FFFFFF)
+CARDS = {
+    "frontend": ("FRONTEND", ["HTML5", "CSS3", "JavaScript", "React"]),
+    "backend": ("BACKEND & BANCO DE DADOS", ["Python", "PHP", "MariaDB", "SQL", "JSON"]),
+    "ferramentas": ("FERRAMENTAS & SISTEMAS", ["Git", "GitHub", "Linux", "Windows", "VS Code"]),
+    "hardware": ("HARDWARE & GAMEDEV", ["Arduino", "Pygame", "Ren'Py"]),
+}
+W, PAD, PH, GAP, TOP = 420, 22, 26, 8, 78
 
-### Backend & Banco de Dados
-![Python](https://img.shields.io/badge/Python-1E3A5F?style=for-the-badge&logo=python&logoColor=FFFFFF)
-![PHP](https://img.shields.io/badge/PHP-1E3A5F?style=for-the-badge&logo=php&logoColor=FFFFFF)
-![MariaDB](https://img.shields.io/badge/MariaDB-1E3A5F?style=for-the-badge&logo=mariadb&logoColor=FFFFFF)
-![SQL](https://img.shields.io/badge/SQL-1E3A5F?style=for-the-badge&logo=postgresql&logoColor=FFFFFF)
-![JSON](https://img.shields.io/badge/JSON-1E3A5F?style=for-the-badge&logo=json&logoColor=FFFFFF)
+def layout(skills):
+    x, y, out = PAD, TOP, []
+    for s in skills:
+        w = int(len(s) * 7.6 + 30)
+        if x + w > W - PAD:
+            x, y = PAD, y + PH + GAP
+        out.append((s, x, y, w))
+        x += w + GAP
+    return out, y + PH + 24
 
-### Ferramentas & Sistemas
-![Git](https://img.shields.io/badge/Git-1E3A5F?style=for-the-badge&logo=git&logoColor=FFFFFF)
-![GitHub](https://img.shields.io/badge/GitHub-1E3A5F?style=for-the-badge&logo=github&logoColor=FFFFFF)
-![Linux](https://img.shields.io/badge/Linux-1E3A5F?style=for-the-badge&logo=linux&logoColor=FFFFFF)
-![Windows](https://img.shields.io/badge/Windows-1E3A5F?style=for-the-badge&logo=windows&logoColor=FFFFFF)
-![VS Code](https://img.shields.io/badge/VS_Code-1E3A5F?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF)
+laid = {k: layout(v[1]) for k, v in CARDS.items()}
+H = max(h for _, h in laid.values())
 
-### Hardware & Gamedev
-![Arduino](https://img.shields.io/badge/Arduino-1E3A5F?style=for-the-badge&logo=arduino&logoColor=FFFFFF)
-![Pygame](https://img.shields.io/badge/Pygame-1E3A5F?style=for-the-badge&logo=python&logoColor=FFFFFF)
-![Ren'Py](https://img.shields.io/badge/RenPy-1E3A5F?style=for-the-badge&logo=renpy&logoColor=FFFFFF)
+for key, (title, _) in CARDS.items():
+    pills, _ = laid[key]
+    p = []
+    for s, x, y, w in pills:
+        p.append(f'<g><rect x="{x}" y="{y}" width="{w}" height="{PH}" rx="3" fill="#121212" stroke="#4a4a4a"/>'
+                 f'<text x="{x+12}" y="{y+17}" fill="#b8b8b8" font-family="Consolas,Menlo,monospace" font-size="12">'
+                 f'<tspan fill="#7a1f2b">†</tspan> {escape(s)}</text></g>')
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232323"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a1f2b" stop-opacity="0"/><stop offset=".5" stop-color="#7a1f2b"/><stop offset="1" stop-color="#7a1f2b" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="6" fill="url(#bg)" stroke="#3a3a3a"/>
+<rect x="7" y="7" width="{W-14}" height="{H-14}" rx="3" fill="none" stroke="#2a2a2a"/>
+<g fill="#5a5a5a" font-family="Georgia,'Times New Roman',serif" font-size="14">
+<text x="12" y="23">✠</text><text x="{W-26}" y="23">✠</text>
+<text x="12" y="{H-12}">✠</text><text x="{W-26}" y="{H-12}">✠</text></g>
+<text x="{W/2}" y="46" text-anchor="middle" fill="#d0d0d0" font-family="Georgia,'Times New Roman',serif" font-size="16" letter-spacing="3" font-weight="bold">{escape(title)}</text>
+<rect x="{PAD}" y="56" width="{W-2*PAD}" height="1.5" fill="url(#ln)"/>
+{chr(10).join(p)}
+</svg>'''
+    open(f"assets/card-{key}.svg", "w", encoding="utf-8").write(svg)
 
----
-<p align="center">
-  <a href="https://github.com/thyghyto">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://instagram.com/thighito1">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-  <a href="mailto:thighito@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
-
----
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=thyghyto&show_icons=true&theme=blue-green&hide_border=true" alt="GitHub Stats">
-</p>
-
----
-
-<div align="center">
-
-## Obrigado por visitar meu perfil!
-
-<img src="https://img.shields.io/badge/STATUS-SESSION%20COMPLETED-008f5a?style=for-the-badge&logo=windows95&logoColor=white">
-
-**Você chegou ao fim da transmissão!** 📡
-
-```text
-thyghyto@github:~$ exit
-
-Encerrando conexão...
-Salvando progresso........ OK
-HACKEANDO SEU COMPUTADOR....... OK
-ROUBANDO ARQUIVOS PRIVADOS.......... OK
-
-brincadeirinha... :P
-
-Obrigado pela visita 👍
-Volte sempre! :D
-_ 
-```
-
-<img src="https://img.shields.io/badge/SEE%20YOU%20NEXT%20TIME!-000000?style=for-the-badge&logo=retroarch&logoColor=00ff00">
-
-**★ End of transmission. ★**
-
-</div>
+open("assets/divider.svg", "w", encoding="utf-8").write('''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a3a3a" stop-opacity="0"/><stop offset=".5" stop-color="#7a1f2b"/><stop offset="1" stop-color="#3a3a3a" stop-opacity="0"/></linearGradient></defs>
+<rect x="0" y="11" width="900" height="1.5" fill="url(#g)"/>
+<text x="450" y="17" text-anchor="middle" fill="#8a8a8a" font-family="Georgia,serif" font-size="16" style="paint-order:stroke" stroke="#0d1117" stroke-width="8">✠</text>
+</svg>''')
