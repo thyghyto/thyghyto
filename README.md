@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/thyghyto/thyghyto/main/assets/bannergif2.gif" alt="banner" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1200&color=B0B0B0&center=true&vCenter=true&width=520&lines=thyghyto%40github%3A~%24+whoami;Dev+Full+Stack+%E2%80%A0+Hardware+%E2%80%A0+Gamedev;Entre+o+c%C3%B3digo+e+a+escurid%C3%A3o..." alt="typing" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1200&color=B0B0B0&center=true&vCenter=true&width=520&lines=thyghyto%40github%3A~%24+whoami;Dev+Full+Stack+%E2%80%A0+Hardware+%E2%80%A0+Gamedev;Entre+o+c%C3%B3digo+e+a+escurid%C3%A3o..." alt="typing" />
+  <img src="https://raw.githubusercontent.com/thyghyto/thyghyto/main/assets/bannergif2.gif" alt="banner" width="100%" />
 </p>
 
 <table align="center">
