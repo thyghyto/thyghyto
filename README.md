@@ -9,7 +9,7 @@
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <h3>&mdash; FRONTEND &mdash;</h3>
+      <h3>&dagger; FRONTEND &dagger;</h3>
       <img src="https://img.shields.io/badge/HTML5-1c1c1c?style=for-the-badge&logo=html5&logoColor=c9c9c9&labelColor=0d0d0d" />
       <img src="https://img.shields.io/badge/CSS3-1c1c1c?style=for-the-badge&logo=css3&logoColor=c9c9c9&labelColor=0d0d0d" />
       <img src="https://img.shields.io/badge/JavaScript-1c1c1c?style=for-the-badge&logo=javascript&logoColor=c9c9c9&labelColor=0d0d0d" />
