@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/thyghyto/thyghyto/main/assets/bannergif1.gif" alt="banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/thyghyto/thyghyto/main/assets/bannergif2.gif" alt="banner" width="100%" />
 </p>
 
 <p align="center">
