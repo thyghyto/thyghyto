@@ -1,51 +1,88 @@
-from xml.sax.saxutils import escape
+<p align="center">
+  <img src="https://raw.githubusercontent.com/thyghyto/thyghyto/main/assets/banner.gif" alt="banner" width="100%" />
+</p>
 
-CARDS = {
-    "frontend": ("FRONTEND", ["HTML5", "CSS3", "JavaScript", "React"]),
-    "backend": ("BACKEND & BANCO DE DADOS", ["Python", "PHP", "MariaDB", "SQL", "JSON"]),
-    "ferramentas": ("FERRAMENTAS & SISTEMAS", ["Git", "GitHub", "Linux", "Windows", "VS Code"]),
-    "hardware": ("HARDWARE & GAMEDEV", ["Arduino", "Pygame", "Ren'Py"]),
-}
-W, PAD, PH, GAP, TOP = 420, 22, 26, 8, 78
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1200&color=B0B0B0&center=true&vCenter=true&width=520&lines=thyghyto%40github%3A~%24+whoami;Dev+Full+Stack+%E2%80%A0+Hardware+%E2%80%A0+Gamedev;Entre+o+c%C3%B3digo+e+a+escurid%C3%A3o..." alt="typing" />
+</p>
 
-def layout(skills):
-    x, y, out = PAD, TOP, []
-    for s in skills:
-        w = int(len(s) * 7.6 + 30)
-        if x + w > W - PAD:
-            x, y = PAD, y + PH + GAP
-        out.append((s, x, y, w))
-        x += w + GAP
-    return out, y + PH + 24
+<p align="center">
+  <img src="assets/Perfil terminal Iceveil em ASCII.png" alt="thyghyto@github" />
+</p>
 
-laid = {k: layout(v[1]) for k, v in CARDS.items()}
-H = max(h for _, h in laid.values())
+<h2 align="center">✠ ARSENAL ✠</h2>
 
-for key, (title, _) in CARDS.items():
-    pills, _ = laid[key]
-    p = []
-    for s, x, y, w in pills:
-        p.append(f'<g><rect x="{x}" y="{y}" width="{w}" height="{PH}" rx="3" fill="#121212" stroke="#4a4a4a"/>'
-                 f'<text x="{x+12}" y="{y+17}" fill="#b8b8b8" font-family="Consolas,Menlo,monospace" font-size="12">'
-                 f'<tspan fill="#7a1f2b">†</tspan> {escape(s)}</text></g>')
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232323"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
-<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a1f2b" stop-opacity="0"/><stop offset=".5" stop-color="#7a1f2b"/><stop offset="1" stop-color="#7a1f2b" stop-opacity="0"/></linearGradient>
-</defs>
-<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="6" fill="url(#bg)" stroke="#3a3a3a"/>
-<rect x="7" y="7" width="{W-14}" height="{H-14}" rx="3" fill="none" stroke="#2a2a2a"/>
-<g fill="#5a5a5a" font-family="Georgia,'Times New Roman',serif" font-size="14">
-<text x="12" y="23">✠</text><text x="{W-26}" y="23">✠</text>
-<text x="12" y="{H-12}">✠</text><text x="{W-26}" y="{H-12}">✠</text></g>
-<text x="{W/2}" y="46" text-anchor="middle" fill="#d0d0d0" font-family="Georgia,'Times New Roman',serif" font-size="16" letter-spacing="3" font-weight="bold">{escape(title)}</text>
-<rect x="{PAD}" y="56" width="{W-2*PAD}" height="1.5" fill="url(#ln)"/>
-{chr(10).join(p)}
-</svg>'''
-    open(f"assets/card-{key}.svg", "w", encoding="utf-8").write(svg)
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <h3>† FRONTEND †</h3>
+      <img src="https://img.shields.io/badge/HTML5-1c1c1c?style=for-the-badge&logo=html5&logoColor=c9c9c9&labelColor=0d0d0d" />
+      <img src="https://img.shields.io/badge/CSS3-1c1c1c?style=for-the-badge&logo=css3&logoColor=c9c9c9&labelColor=0d0d0d" />
+      <img src="https://img.shields.io/badge/JavaScript-1c1c1c?style=for-the-badge&logo=javascript&logoColor=c9c9c9&labelColor=0d0d0d" />
+      <img src="https://img.shields.io/badge/React-1c1c1c?style=for-the-badge&logo=react&logoColor=c9c9c9&labelColor=0d0d0d" />
+    </td>
+    <td align="center" width="50%">
+      <h3>† BACKEND & BANCO †</h3>
+      <img src="https://img.shields.io/badge/Python-1c1c1c?style=for-the-badge&logo=python&logoColor=c9c9c9&labelColor=0d0d0d" />
+      <img src="https://img.shields.io/badge/PHP-1c1c1c?style=for-the-badge&logo=php&logoColor=c9c9c9&labelColor=0d0d0d" />
+      <img src="https://img.shields.io/badge/MariaDB-1c1c1c?style=for-the-badge&logo=mariadb&logoColor=c9c9c9&labelColor=0d0d0d" />
+      <img src="https://img.shields.io/badge/SQL-1c1c1c?style=for-the-badge&logo=postgresql&logoColor=c9c9c9&labelColor=0d0d0d" />
+      <img src="https://img.shields.io/badge/JSON-1c1c1c?style=for-the-badge&logo=json&logoColor=c9c9c9&labelColor=0d0d0d" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <h3>† FERRAMENTAS & SISTEMAS †</h3>
+      <img src="https://img.shields.io/badge/Git-1c1c1c?style=for-the-badge&logo=git&logoColor=c9c9c9&labelColor=0d0d0d" />
+      <img src="https://img.shields.io/badge/GitHub-1c1c1c?style=for-the-badge&logo=github&logoColor=c9c9c9&labelColor=0d0d0d" />
+      <img src="https://img.shields.io/badge/Linux-1c1c1c?style=for-the-badge&logo=linux&logoColor=c9c9c9&labelColor=0d0d0d" />
+      <img src="https://img.shields.io/badge/Windows-1c1c1c?style=for-the-badge&logo=windows&logoColor=c9c9c9&labelColor=0d0d0d" />
+      <img src="https://img.shields.io/badge/VS_Code-1c1c1c?style=for-the-badge&logo=visualstudiocode&logoColor=c9c9c9&labelColor=0d0d0d" />
+    </td>
+    <td align="center" width="50%">
+      <h3>† HARDWARE & GAMEDEV †</h3>
+      <img src="https://img.shields.io/badge/Arduino-1c1c1c?style=for-the-badge&logo=arduino&logoColor=c9c9c9&labelColor=0d0d0d" />
+      <img src="https://img.shields.io/badge/Pygame-1c1c1c?style=for-the-badge&logo=python&logoColor=c9c9c9&labelColor=0d0d0d" />
+      <img src="https://img.shields.io/badge/RenPy-1c1c1c?style=for-the-badge&logo=renpy&logoColor=c9c9c9&labelColor=0d0d0d" />
+    </td>
+  </tr>
+</table>
 
-open("assets/divider.svg", "w", encoding="utf-8").write('''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a3a3a" stop-opacity="0"/><stop offset=".5" stop-color="#7a1f2b"/><stop offset="1" stop-color="#3a3a3a" stop-opacity="0"/></linearGradient></defs>
-<rect x="0" y="11" width="900" height="1.5" fill="url(#g)"/>
-<text x="450" y="17" text-anchor="middle" fill="#8a8a8a" font-family="Georgia,serif" font-size="16" style="paint-order:stroke" stroke="#0d1117" stroke-width="8">✠</text>
-</svg>''')
+<p align="center">
+  <a href="https://github.com/thyghyto"><img src="https://img.shields.io/badge/GitHub-1c1c1c?style=for-the-badge&logo=github&logoColor=c9c9c9&labelColor=0d0d0d" alt="GitHub"></a>
+  <a href="https://instagram.com/thighito1"><img src="https://img.shields.io/badge/Instagram-1c1c1c?style=for-the-badge&logo=instagram&logoColor=c9c9c9&labelColor=0d0d0d" alt="Instagram"></a>
+  <a href="mailto:thighito@gmail.com"><img src="https://img.shields.io/badge/Email-1c1c1c?style=for-the-badge&logo=gmail&logoColor=c9c9c9&labelColor=0d0d0d" alt="Email"></a>
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=thyghyto&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=c9c9c9&text_color=9a9a9a&icon_color=7a1f2b" alt="GitHub Stats">
+</p>
+
+<div align="center">
+
+## Obrigado por visitar meu perfil!
+
+<img src="https://img.shields.io/badge/STATUS-SESSION%20COMPLETED-1c1c1c?style=for-the-badge&logo=windows95&logoColor=c9c9c9&labelColor=7a1f2b">
+
+**Você chegou ao fim da transmissão!** 📡
+
+```text
+thyghyto@github:~$ exit
+
+Encerrando conexão...
+Salvando progresso........ OK
+HACKEANDO SEU COMPUTADOR....... OK
+ROUBANDO ARQUIVOS PRIVADOS.......... OK
+
+brincadeirinha... :P
+
+Obrigado pela visita 👍
+Volte sempre! :D
+_
+```
+
+<img src="https://img.shields.io/badge/SEE%20YOU%20NEXT%20TIME!-0d0d0d?style=for-the-badge&logo=retroarch&logoColor=b0b0b0">
+
+**✠ End of transmission. ✠**
+
+</div>
