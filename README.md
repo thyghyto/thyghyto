@@ -16,7 +16,7 @@
       <img src="https://img.shields.io/badge/React-1c1c1c?style=for-the-badge&logo=react&logoColor=c9c9c9&labelColor=0d0d0d" />
     </td>
     <td align="center" width="50%">
-      <h3>† BACKEND & BANCO †</h3>
+      <h3>&Prime;BACKEND & BANCO&Prime;</h3>
       <img src="https://img.shields.io/badge/Python-1c1c1c?style=for-the-badge&logo=python&logoColor=c9c9c9&labelColor=0d0d0d" />
       <img src="https://img.shields.io/badge/PHP-1c1c1c?style=for-the-badge&logo=php&logoColor=c9c9c9&labelColor=0d0d0d" />
       <img src="https://img.shields.io/badge/MariaDB-1c1c1c?style=for-the-badge&logo=mariadb&logoColor=c9c9c9&labelColor=0d0d0d" />
@@ -26,7 +26,7 @@
   </tr>
   <tr>
     <td align="center" width="50%">
-      <h3>† FERRAMENTAS & SISTEMAS †</h3>
+      <h3>&Prime;FERRAMENTAS & SISTEMAS&Prime;</h3>
       <img src="https://img.shields.io/badge/Git-1c1c1c?style=for-the-badge&logo=git&logoColor=c9c9c9&labelColor=0d0d0d" />
       <img src="https://img.shields.io/badge/GitHub-1c1c1c?style=for-the-badge&logo=github&logoColor=c9c9c9&labelColor=0d0d0d" />
       <img src="https://img.shields.io/badge/Linux-1c1c1c?style=for-the-badge&logo=linux&logoColor=c9c9c9&labelColor=0d0d0d" />
@@ -34,7 +34,7 @@
       <img src="https://img.shields.io/badge/VS_Code-1c1c1c?style=for-the-badge&logo=visualstudiocode&logoColor=c9c9c9&labelColor=0d0d0d" />
     </td>
     <td align="center" width="50%">
-      <h3>† HARDWARE & GAMEDEV †</h3>
+      <h3>&Prime;HARDWARE & GAMEDEV&Prime;</h3>
       <img src="https://img.shields.io/badge/Arduino-1c1c1c?style=for-the-badge&logo=arduino&logoColor=c9c9c9&labelColor=0d0d0d" />
       <img src="https://img.shields.io/badge/Pygame-1c1c1c?style=for-the-badge&logo=python&logoColor=c9c9c9&labelColor=0d0d0d" />
       <img src="https://img.shields.io/badge/RenPy-1c1c1c?style=for-the-badge&logo=renpy&logoColor=c9c9c9&labelColor=0d0d0d" />
