@@ -60,29 +60,4 @@
 
 <div align="center">
 
-## Obrigado por visitar meu perfil!
-
-<img src="https://img.shields.io/badge/STATUS-SESSION%20COMPLETED-1c1c1c?style=for-the-badge&logo=windows95&logoColor=c9c9c9&labelColor=7a1f2b">
-
-**Você chegou ao fim da transmissão!** 📡
-
-```text
-thyghyto@github:~$ exit
-
-Encerrando conexão...
-Salvando progresso........ OK
-HACKEANDO SEU COMPUTADOR....... OK
-ROUBANDO ARQUIVOS PRIVADOS.......... OK
-
-brincadeirinha... :P
-
-Obrigado pela visita 👍
-Volte sempre! :D
-_
-```
-
-<img src="https://img.shields.io/badge/SEE%20YOU%20NEXT%20TIME!-0d0d0d?style=for-the-badge&logo=retroarch&logoColor=b0b0b0">
-
-**✠ End of transmission. ✠**
-
 </div>
